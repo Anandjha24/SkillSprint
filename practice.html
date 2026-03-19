@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillSprint | Practice Lab</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50">
+
+    <!-- Navigation (THIS IS YOUR EXIT BUTTON) -->
+    <nav class="bg-white py-4 px-8 flex justify-between items-center border-b-4 border-black">
+        <div class="text-xl font-black text-gray-900 tracking-tighter">
+            <!-- Clicking "SKILLSPRINT" will take you home -->
+            <a href="index.html">SKILL<span class="text-yellow-500">SPRINT</span></a>
+        </div>
+        <div class="flex space-x-6 items-center">
+            <a href="index.html" class="font-bold text-gray-600 hover:text-black">Home</a>
+            <a href="interview.html" class="font-bold text-gray-600 hover:text-black">Interviews</a>
+            <!-- EXIT BUTTON -->
+            <a href="index.html" class="bg-red-500 text-white px-4 py-1 rounded font-bold text-sm">EXIT LAB</a>
+        </div>
+    </nav>
+
+    <header class="bg-yellow-400 py-10 px-8 border-b-4 border-black text-center">
+        <h1 class="text-4xl font-black italic uppercase">Technical Skill Labs</h1>
+        <p class="font-bold text-black mt-2">Pick a tool and start your challenge.</p>
+    </header>
+
+    <main class="max-w-6xl mx-auto p-8">
+        <div class="grid md:grid-cols-3 gap-8">
+            
+            <!-- EXCEL CARD -->
+            <div class="bg-white border-4 border-black p-6 rounded-2xl shadow-[8px_8px_0px_0px_rgba(22,163,74,1)]">
+                <i class="fa-solid fa-file-excel text-4xl text-green-600 mb-4"></i>
+                <h3 class="text-xl font-black mb-2">Excel: Sales Cleanup</h3>
+                <p class="text-gray-600 text-sm mb-6">Clean 5,000 rows of data using Pivot Tables.</p>
+                <button onclick="alert('Downloading...')" class="w-full bg-black text-white py-3 rounded-xl font-bold mb-2">Download File</button>
+            </div>
+
+            <!-- POWERBI CARD -->
+            <div class="bg-white border-4 border-black p-6 rounded-2xl shadow-[8px_8px_0px_0px_rgba(202,138,4,1)]">
+                <i class="fa-solid fa-chart-pie text-4xl text-yellow-600 mb-4"></i>
+                <h3 class="text-xl font-black mb-2">PowerBI: CEO Dashboard</h3>
+                <p class="text-gray-600 text-sm mb-6">Create YoY growth charts using DAX.</p>
+                <button onclick="alert('Downloading...')" class="w-full bg-black text-white py-3 rounded-xl font-bold mb-2">Get Data</button>
+            </div>
+
+            <!-- PPT CARD -->
+            <div class="bg-white border-4 border-black p-6 rounded-2xl shadow-[8px_8px_0px_0px_rgba(234,88,12,1)]">
+                <i class="fa-solid fa-display text-4xl text-orange-600 mb-4"></i>
+                <h3 class="text-xl font-black mb-2">PPT: Investor Deck</h3>
+                <p class="text-gray-600 text-sm mb-6">Build a 10-slide visual story from scratch.</p>
+                <button onclick="alert('Downloading...')" class="w-full bg-black text-white py-3 rounded-xl font-bold mb-2">Get Brief</button>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>
